@@ -149,3 +149,19 @@ A curated list of the best open-source AI & LLM framework integrations, orchestr
 * [Instructor](https://useinstructor.com) - Structured outputs library for LLMs built on Pydantic, guaranteeing validated JSON schemas across OpenAI, Anthropic, and open-weights models. ([Source Code](https://github.com))
 
 * [Outlines](https://github.io) - Open-source library for structured text generation guaranteeing regex, JSON Schema, and CFG compliance during LLM decoding. ([Source Code](https://github.com))
+
+---
+
+## SaaS / Hosted Platforms
+
+### Sector Overview & Market Dynamics
+
+The global AI & LLM infrastructure, vector database, and orchestration SaaS market is estimated at tens of billions of dollars and is expanding rapidly alongside enterprise agentic AI adoption. The sector is **moderately fragmented**: foundational model providers and hyperscalers compete at the top, while specialized platforms (vector databases, LLM observability, and multi-model routing gateways) carve out distinct niches rather than converging on a single winner-take-all player.
+
+| Platform | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Valuation / Funding) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Cohere](https://cohere.com) | Enterprise LLM, Embed, and Rerank APIs for RAG and search. | Command R7B: $0.0375 / 1M input tokens, $0.15 / 1M output tokens; Embed: $0.10–$0.12 / 1M tokens. | Trial key (non-commercial): 1,000 API calls/month total; 20 RPM (Chat), 10 RPM (Rerank). | ~$5B–$6B+ valuation |
+| [LangSmith (LangChain)](https://smith.langchain.com) | Commercial observability, tracing, evaluation, and deployment platform for LLM apps. | Plus Plan: $39/seat/month (includes 10,000 base traces/month; $2.50 per 1,000 extra traces). | Developer Plan: $0/month, max 1 seat, 5,000 base traces/month, 14-day data retention. | $3B valuation (Series C) |
+| [Pinecone](https://pinecone.io) | Fully managed serverless vector database for low-latency semantic search and RAG. | Builder Plan: $20/month (10 GB storage, 2M read units, 5M write units); Standard starts at $50/month min. | Starter Plan: $0/month, up to 2 GB storage, 1M read units/month, 2M write units/month, 5 indexes (AWS us-east-1 only). | $750M valuation ($138M total funding) |
+| [Zilliz Cloud](https://zilliz.com) | Managed cloud vector database built on open-source Milvus. | Serverless: ~$4 per 1M vector operations; Dedicated Clusters start at ~$99+/month. | Free Tier: $0/month, up to 5 GB storage (~1M 768-dim vectors), 2 collections, 1 admin user, no credit card required. | ~$100M–$500M est. valuation ($113M total funding) |
+| [OpenRouter](https://openrouter.ai) | Unified multi-model LLM routing gateway passing through provider list prices. | Standard Plan: Pay-as-you-go with a 5.5% platform fee on credit purchases (Business: 8% fee). | Free `:free` models: 20 RPM, 50 requests/day (<$10 lifetime spend) or 1,000 requests/day (>=$10 lifetime spend). | Private (undisclosed valuation) |
